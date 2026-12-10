@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny" viewBox="0 0 512 512">
+  <title>gogpm</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <g>
+      <polygon points="256,22 490,139 490,373 256,490 22,373 22,139" fill="#ffffff" stroke="#1b1464" stroke-width="25" stroke-miterlimit="10"/>
+      <polygon points="256,256 30.667,368.667 30.667,143.333" fill="#ffe600"/>
+      <polygon points="481.333,143.022 256,255.378 256,30.667" fill="#2979ff"/>
+      <polygon points="481.333,368.978 256,481.333 256,256.622" fill="#ff1d25"/>
+      <polygon points="256,256 481.333,368.667 481.333,143.333" fill="#d500f9"/>
+      <polygon points="30.667,368.978 256,481.333 256,256.622" fill="#f7931e"/>
+      <polygon points="30.667,143.333 256,256 256,30.667" fill="#00e676"/>
+    </g>
+  </g>
+</svg>
